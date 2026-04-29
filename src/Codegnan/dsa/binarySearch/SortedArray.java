@@ -1,7 +1,7 @@
-package Practise;
+package Codegnan.dsa.binarySearch;
 
-public class SortedArray {
-	
+	public class SortedArray {
+		
 	    public static int searchInsert(int[] nums, int target) {
 	        int left=0,right=nums.length-1;
 	        

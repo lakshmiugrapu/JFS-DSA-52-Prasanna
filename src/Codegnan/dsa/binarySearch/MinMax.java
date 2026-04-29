@@ -1,6 +1,7 @@
-package Practise;
+package Codegnan.dsa.binarySearch;
 
 public class MinMax {
+
 	    public static void main(String[] args) {
 	        int[] arr = {23, 89, 19, 37, 18}; 
 
@@ -19,5 +20,4 @@ public class MinMax {
 	        System.out.println("Minimum element in the array is: " + min);
 	    }
 	}
-
 
